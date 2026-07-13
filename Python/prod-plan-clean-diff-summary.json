@@ -1,0 +1,121 @@
+{
+  "plan_summary": {
+    "add": 0,
+    "change": 7,
+    "destroy": 0
+  },
+  "categorized_changes": {
+    "route_changes": [
+      {
+        "resource": "module.us-west-2-vpc.aws_route_table.private-rt[\"a\"]",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "route_details": {
+          "net_new": [],
+          "net_removed": [
+            {
+              "cidr_block": "100.99.255.0/24",
+              "transit_gateway_id": "tgw-075c17fbb17ca85a5"
+            }
+          ],
+          "modified": []
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_route_table.private-rt[\"b\"]",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "route_details": {
+          "net_new": [],
+          "net_removed": [
+            {
+              "cidr_block": "100.99.255.0/24",
+              "transit_gateway_id": "tgw-075c17fbb17ca85a5"
+            }
+          ],
+          "modified": []
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_route_table.private-rt[\"c\"]",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "route_details": {
+          "net_new": [],
+          "net_removed": [
+            {
+              "cidr_block": "100.99.255.0/24",
+              "transit_gateway_id": "tgw-075c17fbb17ca85a5"
+            }
+          ],
+          "modified": []
+        }
+      }
+    ],
+    "security_group_changes": [
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group.ftr-ws2-sg",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group.ftr-ws4-sg",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group.prod-ws-sg",
+        "action": "change",
+        "raw_action": "updated in-place",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      }
+    ],
+    "other_changes": [
+      {
+        "resource": "module.us-west-2-vpc.aws_cloudwatch_log_group.cloudwatch-flow-logs-group",
+        "action": "change",
+        "raw_action": "updated in-place"
+      }
+    ]
+  },
+  "category_counts": {
+    "route_changes": 3,
+    "security_group_changes": 3,
+    "other_changes": 1
+  }
+}
