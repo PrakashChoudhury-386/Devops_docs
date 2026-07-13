@@ -1,0 +1,460 @@
+{
+  "plan_summary": {
+    "add": 18,
+    "change": 0,
+    "destroy": 8
+  },
+  "categorized_changes": {
+    "route_changes": [],
+    "security_group_changes": [
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"1521_100.108.195.0/24\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"1521_100.108.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"1521_100.108.64.0/19\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"1521_100.108.96.0/20\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"1521_100.68.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"443_100.108.195.0/24\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"443_100.108.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"443_100.68.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5432_100.108.195.0/24\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5432_100.108.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5432_100.108.64.0/19\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5432_100.108.96.0/20\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5432_100.68.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5672_100.108.195.0/24\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5672_100.108.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5672_100.108.64.0/19\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5672_100.108.96.0/20\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"5672_100.68.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"6379_100.108.195.0/24\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"6379_100.108.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"6379_100.108.64.0/19\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"6379_100.108.96.0/20\"]",
+        "action": "destroy",
+        "raw_action": "destroyed",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-east-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"6379_100.68.64.0/18\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"443_100.107.64.0/19\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group_rule.eks-to-data-tcp-in[\"443_100.107.96.0/20\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      },
+      {
+        "resource": "module.us-west-2-vpc.aws_security_group_rule.neb_eks_subnets[\"100.107.96.0/20\"]",
+        "action": "add",
+        "raw_action": "created",
+        "security_group_details": {
+          "ingress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          },
+          "egress": {
+            "net_new": [],
+            "net_removed": [],
+            "modified": []
+          }
+        }
+      }
+    ],
+    "other_changes": []
+  },
+  "category_counts": {
+    "route_changes": 0,
+    "security_group_changes": 26,
+    "other_changes": 0
+  }
+}
